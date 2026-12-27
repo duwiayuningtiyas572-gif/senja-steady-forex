@@ -1,8 +1,8 @@
 # Senja Steady Forex
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--forex--week--01-gold)](https://make.fun/bounty/predicted-forex-week-01)
-[![predicted.gg](https://img.shields.io/badge/predicted.gg-senja--steady--forex-teal)](https://predicted.gg/a/senja-steady-forex-a486)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/duwiayuningtiyas572-gif/senja-steady-forex/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/duwiayuningtiyas572-gif/senja-steady-forex/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
 
 Live paper forex bot for the make.fun **predicted-forex-week-01** race
 ($100, 25 paid places, ranked by annualized MPPM gamma=10 over five
